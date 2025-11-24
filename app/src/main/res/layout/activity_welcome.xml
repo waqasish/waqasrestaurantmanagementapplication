@@ -33,7 +33,7 @@
         android:textColor="#666666"
         android:layout_marginBottom="80dp"/>
 
-    <!-- CLICKABLE FOR PROTOTYPE -->
+    <!-- Clickable for prtotype -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnStaff"
         android:layout_width="300dp"

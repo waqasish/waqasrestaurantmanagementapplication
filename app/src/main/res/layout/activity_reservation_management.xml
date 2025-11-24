@@ -55,7 +55,7 @@
         app:itemTextColor="#FF6B35"
         app:menu="@menu/staff_bottom_menu" />
 
-    <!-- FAB - Add New Reservation -->
+    <!-- Add New Reservation -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fabAddReservation"
         android:layout_width="wrap_content"

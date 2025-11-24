@@ -13,7 +13,7 @@
         android:orientation="vertical"
         android:padding="20dp">
 
-        <!-- DateTime | Name | Table -->
+        <!-- DateTime, Name, Table -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -50,7 +50,7 @@
                 android:textColor="#FF6B35" />
         </LinearLayout>
 
-        <!-- Edit & Cancel Buttons -->
+        <!-- Edit and Cancel Buttons -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

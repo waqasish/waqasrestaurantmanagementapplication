@@ -32,7 +32,7 @@ public class FoodMenuAdapter extends RecyclerView.Adapter<FoodMenuAdapter.ViewHo
         holder.tvDesc.setText(item.description);
         holder.tvPrice.setText("HK$ " + item.priceHKD);
 
-        // Set real food image based on name
+
         int imageRes = holder.itemView.getContext().getResources()
                 .getIdentifier(item.imageName, "drawable", holder.itemView.getContext().getPackageName());
         if (imageRes != 0) {

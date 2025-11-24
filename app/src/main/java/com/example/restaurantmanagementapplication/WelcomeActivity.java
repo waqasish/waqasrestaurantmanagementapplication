@@ -20,9 +20,7 @@ public class WelcomeActivity extends AppCompatActivity {
         // Guest Button → Temporary message (no error!)
         findViewById(R.id.btnGuest).setOnClickListener(v -> {
             Toast.makeText(this, "Guest Login Coming Soon!", Toast.LENGTH_LONG).show();
-            // When you're ready to add Guest Dashboard later, just create the activity
-            // and replace the line above with:
-            // startActivity(new Intent(WelcomeActivity.this, GuestDashboardActivity.class));
+
         });
     }
 }

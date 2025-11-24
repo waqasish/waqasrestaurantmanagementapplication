@@ -18,11 +18,11 @@ public class FoodMenuManagementActivity extends AppCompatActivity {
         BottomNavigationView bottomNav = findViewById(R.id.bottomNavigation);
         bottomNav.setSelectedItemId(R.id.nav_food);
 
-        // RecyclerView setup
+
         RecyclerView rv = findViewById(R.id.rvMenuItems);
         rv.setLayoutManager(new GridLayoutManager(this, 2));
 
-        // ← ALL DATA MUST BE INSIDE onCreate() ←
+
         ArrayList<FoodItem> foodList = new ArrayList<>();
         foodList.add(new FoodItem("Grilled Salmon", "Fresh Atlantic salmon with lemon butter & herbs", "salmon", 268));
         foodList.add(new FoodItem("Wagyu Beef Burger", "A5 Japanese wagyu patty, truffle mayo", "wagyu_burger", 388));
@@ -35,7 +35,7 @@ public class FoodMenuManagementActivity extends AppCompatActivity {
 
         rv.setAdapter(new FoodMenuAdapter(foodList));
 
-        // Replace your current bottomNav.setOnItemSelectedListener with THIS:
+
         bottomNav.setOnItemSelectedListener(item -> {
             int id = item.getItemId();
 

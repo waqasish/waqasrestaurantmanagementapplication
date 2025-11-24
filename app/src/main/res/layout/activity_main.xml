@@ -73,7 +73,7 @@
                     android:inputType="textPassword"/>
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- CLICKABLE FOR PROTOTYPE -->
+            <!-- Clickable for prototype -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnLogin"
                 android:layout_width="match_parent"

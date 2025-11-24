@@ -13,11 +13,11 @@ public class StaffLoginActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
     }
 
-    // THIS METHOD NAME MUST MATCH android:onClick="loginClicked"
+
     public void loginClicked(View view) {
         Intent intent = new Intent(StaffLoginActivity.this, StaffHomeActivity.class);
         startActivity(intent);
         overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
-        finish(); // prevents going back with back button
+        finish();
     }
 }
