@@ -14,7 +14,8 @@ public class WelcomeActivity extends AppCompatActivity {
 
         // Staff Button → Go to your existing Staff Login
         findViewById(R.id.btnStaff).setOnClickListener(v -> {
-            startActivity(new Intent(WelcomeActivity.this, MainActivity.class));
+            startActivity(new Intent(WelcomeActivity.this, StaffLoginActivity.class));
+            overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
         });
 
         // Guest Button → Temporary message (no error!)
